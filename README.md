@@ -5,24 +5,34 @@ In addition to general data analysis, I am also learning to apply statistical an
 ---
 ## About Me
 
-I am a data analysis learner and practitioner, currently building a structured portfolio through hands-on projects.  
-My work emphasizes:
+I am interested in transforming raw data into meaningful insights, identifying patterns, solving practical problems, and supporting data-driven decision-making across various domains.
 
-- Translating raw data into **clear, explainable insights**
-- Using **SQL, Python, Excel, and Tableau** appropriately based on the question
-- Designing analyses that are **portfolio-ready**, not just technically correct
-- Applying statistical methods to **quality, reliability, and process data**
+My work focuses on:
 
-In addition to data analysis, I am currently studying Quality Control and Reliability Engineering, including:
+- Data cleaning, preprocessing, and exploratory data analysis (EDA)
+- Statistical analysis and hypothesis testing
+- Data visualization and effective communication of insights
+- Applying SQL, Python, Excel, and Tableau to practical problems
+- Machine learning and predictive modeling
+- Model evaluation and performance analysis
+- Developing reproducible, interpretable, and well-documented analytical workflows
 
-- Statistical Process Control (SPC)
-- Acceptance Sampling
-- Probability Distributions (Normal, Lognormal, Weibull, Exponential)
-- Probability Plots for distribution identification
-- Life data analysis and basic reliability metrics (Failure Rate, MTTF)
+## Areas of Interest
 
-My long-term goal is to apply data analysis and statistical methods to manufacturing data, process data, yield analysis, and reliability/life data.
+- Data Analytics
+- Applied Statistics
+- Business Analytics
+- Machine Learning
+- Data Visualization
+- Image Processing and Measurement Analysis
+- Quality Control and Process Improvement
+- Reliability Analysis
 
+## My Goal
+
+My goal is to apply data analysis, statistical methods, and computational techniques to real-world problems across different industries.
+
+Through continuous learning and practical projects, I aim to develop analytical solutions that are not only technically sound but also interpretable, reliable, and practically valuable.
 ---
 
 ## Skills & Tools
