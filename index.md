@@ -12,18 +12,9 @@ analysis.
 I focus on clear analytical thinking, reproducible workflows,
 systematic evaluation, and practical problem-solving.
 
-Python、SQL、統計解析、データ可視化、機械学習、
-画像処理に関する自主プロジェクトを公開しています。
-
-特に、実験データ解析、測定精度評価、製造データ分析、
-品質管理、信頼性解析に関心があります。
-
-論理的な分析、再現性のある分析プロセス、
-体系的な評価、実践的な課題解決を重視しています。
-
 ---
 
-## About Me（自己紹介）
+## About Me
 
 - Aspiring **Data Analyst / Data Scientist**
 - Interested in **Applied Statistics and Experimental Data Analysis**
@@ -33,19 +24,9 @@ Python、SQL、統計解析、データ可視化、機械学習、
 - Building reproducible and well-documented analytical workflows
 - Actively learning new technologies according to project requirements
 
-<br>
-
-- データアナリスト／データサイエンティストを目指しています。
-- 応用統計学および実験データ解析に関心があります。
-- Python、SQL、Tableauを用いた分析プロジェクトに取り組んでいます。
-- 画像処理やシミュレーションを用いた分析にも取り組んでいます。
-- 統計的手法を実践的な分析課題に応用しています。
-- 分析の再現性と技術ドキュメントの作成を重視しています。
-- 課題に応じて必要な知識や技術を自主的に習得しています。
-
 ---
 
-## Technical Skills（技術スキル）
+## Technical Skills
 
 | Category | Skills |
 |---|---|
@@ -63,7 +44,7 @@ Python、SQL、統計解析、データ可視化、機械学習、
 
 ---
 
-## Projects（プロジェクト）
+## Projects
 
 ### Particle Image Analysis and Measurement Accuracy Evaluation
 
@@ -106,7 +87,7 @@ with my existing knowledge of statistical analysis.
 これまで学んできた統計解析の知識と新たな画像処理技術を
 組み合わせて取り組んだものです。
 
-[View Project](IMAGE_PROCESSING_REPOSITORY_URL)
+[View Project](https://github.com/rojay0910-boop/Particle-Size-Analysis-Using-Python))
 
 ---
 
@@ -215,22 +196,6 @@ This portfolio is evolving toward the following areas:
 - Quality Control and Process Improvement
 - Reliability Analysis
 - Semiconductor Industry Analysis
-
-<br>
-
-今後は以下の分野に関連する分析プロジェクトを
-さらに充実させていく予定です。
-
-- データ分析
-- 応用統計学
-- 実験データ解析
-- 画像処理・画像計測
-- シミュレーションを用いた分析
-- 機械学習・予測モデル
-- 製造データ分析
-- 品質管理・工程改善
-- 信頼性解析
-- 半導体産業分析
 
 ---
 
