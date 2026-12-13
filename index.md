@@ -19,7 +19,6 @@ systematic evaluation, and practical problem-solving.
 - Aspiring **Data Analyst / Data Scientist**
 - Interested in **Applied Statistics and Experimental Data Analysis**
 - Developing analytical projects using **Python, SQL, and Tableau**
-- Exploring **Image Processing and Simulation-Based Analysis**
 - Applying statistical methods to practical analytical problems
 - Building reproducible and well-documented analytical workflows
 - Actively learning new technologies according to project requirements
