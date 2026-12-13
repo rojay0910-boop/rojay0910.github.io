@@ -97,13 +97,17 @@ curing age, and compressive strength using Python.
 [View Project](https://github.com/rojay0910-boop/Concrete-Strength-Statistical-Analysis)
 
 ---
-### House Prices - Advanced Regression Techniques
+### House Prices - Advanced Regression Techniques (Kaggle Competition)
+
+**Python / Statistical Analysis / Machine Learning / Predictive Modeling**
 
 [View Project](https://www.kaggle.com/code/nonesuch0910/notebook58cf466a42)
 
 ---
 
 ### GitHub Repository File-Type Analysis
+
+**Google BigQuery / SQL / Exploratory Data Analysis**
 
 Analyzing the public `github_repos` dataset in Google BigQuery
 to demonstrate practical SQL analytics skills, including joins,
@@ -120,6 +124,8 @@ JOIN、集計、ウィンドウ関数などを活用し、
 ---
 
 ### Foundry-Level Timeline Analysis of Advanced Semiconductor Process Nodes
+
+**Semiconductor Technology / Data Analysis / Data Visualization**
 
 Analyzing the evolution of advanced semiconductor process nodes
 through a foundry-level technology timeline, focusing on
