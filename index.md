@@ -48,8 +48,6 @@ systematic evaluation, and practical problem-solving.
 
 ### Particle Image Analysis and Measurement Accuracy Evaluation
 
-**Python / OpenCV / NumPy / Statistical Analysis**
-
 An experimental image analysis project investigating particle detection,
 diameter measurement, and the effects of noise and particle overlap
 on measurement accuracy.
@@ -87,13 +85,25 @@ with my existing knowledge of statistical analysis.
 これまで学んできた統計解析の知識と新たな画像処理技術を
 組み合わせて取り組んだものです。
 
-[View Project](https://github.com/rojay0910-boop/Particle-Size-Analysis-Using-Python))
+[View Project](https://github.com/rojay0910-boop/Particle-Size-Analysis-Using-Python)
+
+---
+
+### Concrete-Strength-Statistical-Analysis
+
+Statistical analysis of the relationships between concrete mix composition, 
+curing age, and compressive strength using Python.
+
+[View Project](https://github.com/rojay0910-boop/Concrete-Strength-Statistical-Analysis)
+
+---
+### House Prices - Advanced Regression Techniques
+
+[View Project](https://www.kaggle.com/code/nonesuch0910/notebook58cf466a42)
 
 ---
 
 ### GitHub Repository File-Type Analysis
-
-**Google BigQuery / SQL / Exploratory Data Analysis**
 
 Analyzing the public `github_repos` dataset in Google BigQuery
 to demonstrate practical SQL analytics skills, including joins,
@@ -111,8 +121,6 @@ JOIN、集計、ウィンドウ関数などを活用し、
 
 ### Foundry-Level Timeline Analysis of Advanced Semiconductor Process Nodes
 
-**Semiconductor Technology / Data Analysis / Data Visualization**
-
 Analyzing the evolution of advanced semiconductor process nodes
 through a foundry-level technology timeline, focusing on
 architectural inflection points rather than nominal node labels.
@@ -126,7 +134,7 @@ architectural inflection points rather than nominal node labels.
 
 ---
 
-## Analytical Approach（分析への取り組み方）
+## Analytical Approach
 
 My analytical workflow emphasizes the following steps:
 
@@ -139,6 +147,7 @@ My analytical workflow emphasizes the following steps:
 7. Documentation and reproducibility
 
 <br>
+（分析への取り組み方）
 
 分析プロジェクトでは、以下のプロセスを重視しています。
 
@@ -152,7 +161,7 @@ My analytical workflow emphasizes the following steps:
 
 ---
 
-## Learning Journey（学習への取り組み）
+## Learning Journey
 
 I have been independently developing my skills in Python,
 SQL, statistical analysis, machine learning, and data visualization
@@ -167,6 +176,7 @@ but also to understand how to apply them effectively
 to practical analytical and research-related problems.
 
 <br>
+（学習への取り組み）
 
 オンライン教材や自主プロジェクトを通じて、
 Python、SQL、統計解析、機械学習、
