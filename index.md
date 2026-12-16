@@ -45,6 +45,21 @@ systematic evaluation, and practical problem-solving.
 
 ## Projects
 
+### Concrete-Strength-Statistical-Analysis
+
+Statistical analysis of the relationships between concrete mix composition, 
+curing age, and compressive strength using Python.
+
+[View Project](https://github.com/rojay0910-boop/Concrete-Strength-Statistical-Analysis)
+
+---
+### House Prices - Advanced Regression Techniques (Kaggle Competition)
+
+**Python / Statistical Analysis / Machine Learning / Predictive Modeling**
+
+[View Project](https://www.kaggle.com/code/nonesuch0910/notebook58cf466a42)
+
+---
 ### Particle Image Analysis and Measurement Accuracy Evaluation
 
 An experimental image analysis project investigating particle detection,
@@ -85,22 +100,6 @@ with my existing knowledge of statistical analysis.
 組み合わせて取り組んだものです。
 
 [View Project](https://github.com/rojay0910-boop/Particle-Size-Analysis-Using-Python)
-
----
-
-### Concrete-Strength-Statistical-Analysis
-
-Statistical analysis of the relationships between concrete mix composition, 
-curing age, and compressive strength using Python.
-
-[View Project](https://github.com/rojay0910-boop/Concrete-Strength-Statistical-Analysis)
-
----
-### House Prices - Advanced Regression Techniques (Kaggle Competition)
-
-**Python / Statistical Analysis / Machine Learning / Predictive Modeling**
-
-[View Project](https://www.kaggle.com/code/nonesuch0910/notebook58cf466a42)
 
 ---
 
