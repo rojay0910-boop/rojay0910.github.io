@@ -101,21 +101,6 @@ Develop interactive dashboards to explore data, communicate analytical findings,
 
 ---
 
-## Analytical Workflow
-
-My projects generally follow a structured analytical workflow:
-
-1. Problem definition
-2. Data collection and understanding
-3. Data cleaning and preprocessing
-4. Exploratory data analysis
-5. Statistical analysis or modeling
-6. Performance evaluation and validation
-7. Visualization and interpretation
-8. Conclusions, limitations, and documentation
-
----
-
 ## Current Learning Focus
 
 This portfolio is continuously evolving.
