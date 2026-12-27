@@ -24,19 +24,6 @@ My analytical approach emphasizes:
 
 ---
 
-## Areas of Interest
-
-- Data Analytics
-- Applied Statistics
-- Business Analytics
-- Machine Learning and Predictive Modeling
-- Data Visualization
-- Image Processing and Measurement Analysis
-- Quality Control and Process Improvement
-- Reliability Analysis
-
----
-
 ## Skills & Tools
 
 | Category | Skills & Tools |
