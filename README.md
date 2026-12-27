@@ -118,14 +118,6 @@ My current learning focus includes:
 
 ---
 
-## My Goal
-
-My goal is to apply data analysis, statistical methods, and computational techniques to real-world problems across different industries.
-
-Through continuous learning and practical projects, I aim to develop analytical solutions that are not only technically sound but also interpretable, reliable, and practically valuable.
-
----
-
 ## Contact
 
 If you would like to discuss my projects or provide feedback, feel free to reach out.
